@@ -1,0 +1,1 @@
+This is a tiny test transcript. The team decided to adopt a new logging library and rejected the previous approach.

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "7b01fb53-fd7d-4c46-9d2b-5577409bb38c",
+    "title": "Decision 1",
+    "summary": "We rejected it for specific reasons and those reasons turned out to be correct.",
+    "decision": "We rejected it for specific reasons and those reasons turned out to be correct.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "ae0e482a-a24f-4033-b108-8ddeb5c33c72.pdf",
+    "created_at": "2026-05-16T03:20:17.807897+00:00"
+  },
+  {
+    "id": "aa4a22ae-7755-4a60-9eb4-d97b8f4284db",
+    "title": "Decision 2",
+    "summary": "We chose Option C \u2014 redeploying two engineers to sales engineering instead of cutting them.",
+    "decision": "We chose Option C \u2014 redeploying two engineers to sales engineering instead of cutting them.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "ae0e482a-a24f-4033-b108-8ddeb5c33c72.pdf",
+    "created_at": "2026-05-16T03:20:17.807897+00:00"
+  },
+  {
+    "id": "142b5901-e63b-4b46-b5f9-f48ed4b251b3",
+    "title": "Decision 3",
+    "summary": "For the record: Option A \u2014 engineering headcount reduction \u2014 was rejected for the same reason it was rejected in 2022.",
+    "decision": "For the record: Option A \u2014 engineering headcount reduction \u2014 was rejected for the same reason it was rejected in 2022.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "ae0e482a-a24f-4033-b108-8ddeb5c33c72.pdf",
+    "created_at": "2026-05-16T03:20:17.807897+00:00"
+  },
+  {
+    "id": "3e80a468-7afc-49df-a76b-11b87785cbf4",
+    "title": "Decision 1",
+    "summary": "For the record: Option A was rejected specifically because the mobile app team is critical to our growth trajectory and to active enterprise evaluations.",
+    "decision": "For the record: Option A was rejected specifically because the mobile app team is critical to our growth trajectory and to active enterprise evaluations.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "1a5ab57b-48d1-4aa3-9cc3-8cbc185aa591.pdf",
+    "created_at": "2026-05-16T03:20:15.817814+00:00"
+  },
+  {
+    "id": "cc286eb8-1c42-4f64-bdde-12b75520525a",
+    "title": "Decision 1",
+    "summary": "We rejected it for specific reasons and those reasons turned out to be correct.",
+    "decision": "We rejected it for specific reasons and those reasons turned out to be correct.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "ae0e482a-a24f-4033-b108-8ddeb5c33c72.pdf",
+    "created_at": "2026-05-16T03:18:51.897093+00:00"
+  },
+  {
+    "id": "1d5e599f-5a88-4a20-9d44-3646bfb0ac5a",
+    "title": "Decision 2",
+    "summary": "We chose Option C \u2014 redeploying two engineers to sales engineering instead of cutting them.",
+    "decision": "We chose Option C \u2014 redeploying two engineers to sales engineering instead of cutting them.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "ae0e482a-a24f-4033-b108-8ddeb5c33c72.pdf",
+    "created_at": "2026-05-16T03:18:51.897093+00:00"
+  },
+  {
+    "id": "499d6688-2154-4723-8579-e9950289cf56",
+    "title": "Decision 3",
+    "summary": "For the record: Option A \u2014 engineering headcount reduction \u2014 was rejected for the same reason it was rejected in 2022.",
+    "decision": "For the record: Option A \u2014 engineering headcount reduction \u2014 was rejected for the same reason it was rejected in 2022.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "ae0e482a-a24f-4033-b108-8ddeb5c33c72.pdf",
+    "created_at": "2026-05-16T03:18:51.897093+00:00"
+  },
+  {
+    "id": "f645777b-9461-42a0-9c44-85315dc78728",
+    "title": "Decision 1",
+    "summary": "For the record: Option A was rejected specifically because the mobile app team is critical to our growth trajectory and to active enterprise evaluations.",
+    "decision": "For the record: Option A was rejected specifically because the mobile app team is critical to our growth trajectory and to active enterprise evaluations.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "1a5ab57b-48d1-4aa3-9cc3-8cbc185aa591.pdf",
+    "created_at": "2026-05-16T03:18:49.946316+00:00"
+  },
+  {
+    "id": "d19eaa31-6cad-49e7-a740-8e68877798d9",
+    "title": "Decision 1",
+    "summary": "The team decided to adopt a new logging library and rejected the previous approach.",
+    "decision": "The team decided to adopt a new logging library and rejected the previous approach.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "test_upload.txt",
+    "created_at": "2026-05-16T03:14:35.025674+00:00"
+  },
+  {
+    "id": "6290c689-2319-4f18-955e-d25a4a13c4fd",
+    "title": "Decision 2",
+    "summary": "The MongoDB option was rejected due to reporting complexity.",
+    "decision": "The MongoDB option was rejected due to reporting complexity.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "demo.txt",
+    "created_at": "2026-05-13T18:41:17.012060+00:00"
+  },
+  {
+    "id": "e595c32d-318e-4abf-9499-a06d87839f43",
+    "title": "Decision 3",
+    "summary": "Alice approved the change.",
+    "decision": "Alice approved the change.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "demo.txt",
+    "created_at": "2026-05-13T18:41:17.012060+00:00"
+  },
+  {
+    "id": "f4319335-98a0-4263-a179-b13939437b16",
+    "title": "Decision 1",
+    "summary": "We decided to use Postgres because analytics joins were too hard in MongoDB.",
+    "decision": "We decided to use Postgres because analytics joins were too hard in MongoDB.",
+    "rationale": "Extracted with fallback parser because Gemini was unavailable or no API key was configured.",
+    "outcome": "documented",
+    "source": "demo.txt",
+    "created_at": "2026-05-13T18:41:17.011386+00:00"
+  }
+]
